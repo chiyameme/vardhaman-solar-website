@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vardhmaan Green Energy Solutions Pvt. Ltd. | Solar Installation & Trading in Kota</title>
+  <meta name="description" content="Vardhmaan Green Energy Solutions Pvt. Ltd. - Residential & Commercial Solar Installation, Monthly Maintenance, Battery & Inverter Replacement, and Wholesale Solar Component Trading in Kota, Rajasthan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --blue: #0e76c7;
+      --blue-bright: #1ea1f2;
+      --blue-dark: #094f8a;
+      --green: #00a86b;
+      --green-dark: #007d56;
+      --bg: #f6fafc;
+      --surface: #ffffff;
+      --text: #0f1f2e;
+      --muted: #526577;
+      --border: #dce7ef;
+      --shadow: 0 12px 32px rgba(10, 62, 105, 0.08);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top Bar */
+    .topbar {
+      background: #08233a;
+      color: #dcebf7;
+      font-size: 0.85rem;
+      padding: 8px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .topbar-links a:hover { color: #5ce1a8; }
+
+    /* Header / Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-logo { width: 46px; height: 42px; flex-shrink: 0; }
+    .brand-text strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--blue-dark);
+      line-height: 1.15;
+    }
+    .brand-text span {
+      font-size: 0.75rem;
+      color: var(--green-dark);
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--blue); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .lang-btn {
+      border: 1.5px solid var(--blue);
+      background: #eef7fe;
+      color: var(--blue-dark);
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: 0.2s;
+    }
+    .lang-btn:hover { background: var(--blue); color: #fff; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue), var(--green));
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(14, 118, 199, 0.25);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--blue-dark);
+      border: 1.5px solid var(--border);
+    }
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #fff;
+    }
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      background: radial-gradient(circle at top right, rgba(30, 161, 242, 0.14), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(0, 168, 107, 0.12), transparent 45%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e6f7f0;
+      color: var(--green-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      line-height: 1.15;
+      color: #072238;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .trust-item strong { display: block; color: var(--blue-dark); font-size: 1.05rem; }
+    .trust-item span { font-size: 0.83rem; color: var(--muted); }
+
+    /* Hero Calculator Card */
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .calc-card h3 { color: var(--blue-dark); margin-bottom: 6px; font-size: 1.2rem; }
+    .calc-card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
+    .range-row { margin-bottom: 16px; }
+    .range-header { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 8px; }
+    input[type="range"] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+    .calc-results {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: #f2f8fc;
+      padding: 14px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+    .calc-stat span { display: block; font-size: 0.78rem; color: var(--muted); }
+    .calc-stat strong { font-size: 1.15rem; color: var(--blue-dark); }
+    .calc-note { font-size: 0.78rem; color: var(--muted); margin-bottom: 14px; }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 40px; }
+    .section-head .eyebrow {
+      color: var(--green-dark);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .section-head h2 { font-size: clamp(1.6rem, 2.8vw, 2.25rem); margin: 6px 0 10px; color: #072238; }
+    .section-head p { color: var(--muted); }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(10, 62, 105, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      background: linear-gradient(135deg, rgba(30, 161, 242, 0.14), rgba(0, 168, 107, 0.16));
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: #092c48; }
+    .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+    .price-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      background: #eaf5fd;
+      padding: 5px 10px;
+      border-radius: 6px;
+      align-self: flex-start;
+    }
+
+    /* B2B Trade Section */
+    .trade-section {
+      background: linear-gradient(135deg, #072742, #094a54);
+      color: #fff;
+    }
+    .trade-section .section-head h2,
+    .trade-section .section-head p { color: #e5f3fa; }
+    .trade-section .eyebrow { color: #5ce1a8; }
+    .trade-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .trade-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .trade-item h4 { color: #67e8b5; margin-bottom: 6px; font-size: 1.02rem; }
+    .trade-item p { font-size: 0.88rem; color: #d5e7f2; }
+    .trade-cta-box {
+      margin-top: 30px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Form Section */
+    .form-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+    .form-info {
+      background: linear-gradient(160deg, var(--blue-dark), var(--green-dark));
+      color: #fff;
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .form-info h3 { font-size: 1.45rem; margin-bottom: 10px; }
+    .form-info p { color: #dceef8; font-size: 0.95rem; margin-bottom: 22px; }
+    .contact-list { display: grid; gap: 14px; font-size: 0.95rem; }
+    .contact-list div { background: rgba(255,255,255,0.1); padding: 12px 14px; border-radius: 10px; }
+
+    .form-panel { padding: 34px; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; background: #eff5f9; padding: 5px; border-radius: 10px; }
+    .tab-btn {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: transparent;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .tab-btn.active { background: #fff; color: var(--blue-dark); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.85rem; font-weight: 600; color: #20374c; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--blue); }
+    .form-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+    .status-msg {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .status-msg.success { display: block; background: #e8f8f0; color: #0c6b3d; border: 1px solid #a7e4c4; }
+    .status-msg.error { display: block; background: #fdecec; color: #9c1d1d; border: 1px solid #f5bcbc; }
+
+    /* Footer */
+    footer {
+      background: #071b2d;
+      color: #c7d9e8;
+      padding: 40px 0 24px;
+      font-size: 0.9rem;
+    }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-bottom { padding-top: 18px; text-align: center; font-size: 0.82rem; color: #8da6bc; }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 99;
+      background: #16a34a;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid, .form-wrap { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+      .trade-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: inline-block; }
+      .grid-3, .grid-2, .trade-grid, .form-grid, .trust-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-i18n="topbar_area">Serving Kota, Rajasthan &amp; Nearby Districts</span>
+      <div class="topbar-links">
+        <a href="tel:+917340067447">📞 +91 73400 67447</a>
+        <a href="mailto:vardhmaansolar@gmail.com">✉️ vardhmaansolar@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <!-- Tip: Once hosted with your PNG file, you can replace this SVG with <img src="logo.png" alt="Vardhmaan Logo" class="brand-logo" /> -->
+        <svg class="brand-logo" viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg" aria-label="Vardhmaan Green Energy Logo">
+          <defs>
+            <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#25a4f5"/>
+              <stop offset="100%" stop-color="#0b67b2"/>
+            </linearGradient>
+            <linearGradient id="greenGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#00b96b"/>
+              <stop offset="100%" stop-color="#06827c"/>
+            </linearGradient>
+            <clipPath id="leftArm">
+              <polygon points="8,10 34,10 60,72 47,100"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#leftArm)">
+            <rect x="0" y="0" width="70" height="110" fill="url(#blueGrad)"/>
+            <g stroke="#ffffff" stroke-width="2.2" opacity="0.9">
+              <line x1="21" y1="5" x2="54" y2="90"/>
+              <line x1="33" y1="5" x2="66" y2="90"/>
+              <line x1="5" y1="28" x2="55" y2="20"/>
+              <line x1="12" y1="47" x2="62" y2="39"/>
+              <line x1="19" y1="66" x2="69" y2="58"/>
+              <line x1="26" y1="85" x2="76" y2="77"/>
+            </g>
+          </g>
+          <polygon points="112,10 86,10 47,100 69,100" fill="url(#greenGrad)"/>
+          <polygon points="112,10 86,10 68,52" fill="#18b7a5" opacity="0.45"/>
+        </svg>
+        <div class="brand-text">
+          <strong>Vardhmaan Green Energy</strong>
+          <span data-i18n="brand_sub">Solutions Pvt. Ltd. • Kota</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#trading" data-i18n="nav_trading">Fitter Trading</a>
+        <a href="#calculator" data-i18n="nav_calc">Solar Estimator</a>
+        <a href="#contact" data-i18n="nav_contact">Request Quote</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">हिंदी</button>
+        <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge" data-i18n="hero_badge">☀️ Trusted Solar Fitters &amp; Component Traders in Kota</div>
+        <h1 data-i18n="hero_title">Complete Solar Installations &amp; Wholesale Components for Kota</h1>
+        <p data-i18n="hero_desc">
+          From rooftop residential &amp; commercial solar systems to monthly maintenance, battery/inverter replacement, and bulk component trading for fellow solar installers—custom quotes tailored to your exact need.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary" data-i18n="cta_quote">Request Custom Quote</a>
+          <a href="#trading" class="btn btn-secondary" data-i18n="cta_trade">B2B Fitter Supply</a>
+        </div>
+        <div class="trust-row">
+          <div class="trust-item">
+            <strong data-i18n="trust_1_t">Residential &amp; Commercial</strong>
+            <span data-i18n="trust_1_s">End-to-end rooftop fitting</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_2_t">B2B Component Trading</strong>
+            <span data-i18n="trust_2_s">Supplying local fitters</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_3_t">Monthly Service &amp; AMC</strong>
+            <span data-i18n="trust_3_s">Fast support in Kota</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Kota Solar Estimator -->
+      <div class="calc-card" id="calculator">
+        <h3 data-i18n="calc_title">Kota Solar System Estimator</h3>
+        <p data-i18n="calc_sub">Slide to match your monthly electricity bill to estimate the right kW size.</p>
+        <div class="range-row">
+          <div class="range-header">
+            <span data-i18n="calc_bill_label">Monthly Electricity Bill</span>
+            <strong id="billDisplay">₹4,500</strong>
+          </div>
+          <input type="range" id="billSlider" min="1500" max="50000" step="500" value="4500" oninput="updateCalc()" />
+        </div>
+        <div class="calc-results">
+          <div class="calc-stat">
+            <span data-i18n="calc_size_label">Recommended Size</span>
+            <strong id="kwOutput">3 kW</strong>
+          </div>
+          <div class="calc-stat">
+            <span data-i18n="calc_roof_label">Approx. Roof Space</span>
+            <strong id="roofOutput">300 sq. ft.</strong>
+          </div>
+          <div class="calc-stat">
+            <span data-i18n="calc_units_label">Est. Monthly Units</span>
+            <strong id="unitsOutput">360 Units</strong>
+          </div>
+          <div class="calc-stat">
+            <span data-i18n="calc_price_label">System Pricing</span>
+            <strong data-i18n="price_on_req">On Request</strong>
+          </div>
+        </div>
+        <p class="calc-note" data-i18n="calc_note">Note: Pricing depends on panel brand, structure height, and net-metering. PM Surya Ghar subsidy guidance available for eligible homes.</p>
+        <button class="btn btn-primary" style="width:100%;" onclick="prefillFromCalc()" data-i18n="calc_btn">Get Exact Quote for This Size</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="srv_eyebrow">What We Do</span>
+        <h2 data-i18n="srv_title">Complete Solar Solutions Under One Roof</h2>
+        <p data-i18n="srv_sub">All installations, replacements, and maintenance plans are quoted after reviewing your site or requirement.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <div class="icon-box">🏠</div>
+            <h3 data-i18n="s1_t">Residential Rooftop Solar</h3>
+            <p data-i18n="s1_d">On-grid, off-grid, and hybrid solar installations for homes in Kota with JVVNL net-metering coordination.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Price on Request</span>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="icon-box">🏭</div>
+            <h3 data-i18n="s2_t">Commercial &amp; Institutional</h3>
+            <p data-i18n="s2_d">High-efficiency solar systems for coaching institutes, hostels, shops, hospitals, factories, and offices.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Price on Request</span>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="icon-box">🔋</div>
+            <h3 data-i18n="s3_t">Battery &amp; Inverter Replacement</h3>
+            <p data-i18n="s3_d">Quick replacement and upgrades for solar inverters, tubular/lithium batteries, and backup units.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Price on Request</span>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="icon-box">🛠️</div>
+            <h3 data-i18n="s4_t">Monthly Maintenance &amp; Cleaning</h3>
+            <p data-i18n="s4_d">Scheduled panel cleaning, loose connection checks, inverter health inspection, and fault repair.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Price on Request</span>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="icon-box">📦</div>
+            <h3 data-i18n="s5_t">Solar Component Trading</h3>
+            <p data-i18n="s5_d">Reliable component supply for smaller solar fitters and contractors—panels, inverters, structures, and BOS items.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Trade Rate on Request</span>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="icon-box">📐</div>
+            <h3 data-i18n="s6_t">Site Survey &amp; System Upgrades</h3>
+            <p data-i18n="s6_d">Free initial guidance for expanding existing kW capacity or shifting old solar setups safely.</p>
+          </div>
+          <span class="price-tag" data-i18n="price_on_req_tag">Price on Request</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B Fitter Trading Section -->
+  <section class="trade-section" id="trading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="trd_eyebrow">For Solar Fitters &amp; Contractors</span>
+        <h2 data-i18n="trd_title">B2B Wholesale Solar Component Trading</h2>
+        <p data-i18n="trd_sub">Are you a small-scale solar fitter or electrician? Source all solar components from one reliable local partner in Kota. Rates are shared privately on request.</p>
+      </div>
+
+      <div class="trade-grid">
+        <div class="trade-item">
+          <h4 data-i18n="tr1_t">Solar Panels</h4>
+          <p data-i18n="tr1_d">Mono PERC, Bifacial &amp; TOPCon modules in standard and bulk quantities.</p>
+        </div>
+        <div class="trade-item">
+          <h4 data-i18n="tr2_t">Inverters &amp; Batteries</h4>
+          <p data-i18n="tr2_d">On-grid, off-grid, hybrid inverters and solar batteries from trusted brands.</p>
+        </div>
+        <div class="trade-item">
+          <h4 data-i18n="tr3_t">BOS &amp; Protection</h4>
+          <p data-i18n="tr3_d">ACDB, DCDB, MC4 connectors, DC/AC cables, earthing kits &amp; lightning arresters.</p>
+        </div>
+        <div class="trade-item">
+          <h4 data-i18n="tr4_t">Mounting Structures</h4>
+          <p data-i18n="tr4_d">GI / HDG elevated structures, clamps, rails, and fasteners ready for site work.</p>
+        </div>
+      </div>
+
+      <div class="trade-cta-box">
+        <div>
+          <strong style="font-size:1.1rem;" data-i18n="trd_box_t">Need Today's Fitter / Dealer Rate List?</strong>
+          <p style="font-size:0.9rem; color:#d5e7f2;" data-i18n="trd_box_d">Send your component list via the Trade Enquiry tab or WhatsApp for confidential B2B rates.</p>
+        </div>
+        <button class="btn btn-primary" onclick="selectFormTab('trade')" data-i18n="trd_btn">Open Trade Enquiry Form</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enquiry Form Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="form-wrap">
+        <div class="form-info">
+          <div>
+            <h3 data-i18n="cnt_title">Get Your Custom Quote</h3>
+            <p data-i18n="cnt_desc">Submit your details below. Every enquiry is logged in our system, emailed to our team, and can be sent straight to WhatsApp for faster response.</p>
+            <div class="contact-list">
+              <div><strong>📍 <span data-i18n="cnt_addr_lbl">Service Area:</span></strong> Kota, Rajasthan</div>
+              <div><strong>📞 <span data-i18n="cnt_phone_lbl">Phone / WhatsApp:</span></strong> <a href="tel:+917340067447">+91 73400 67447</a></div>
+              <div><strong>✉️ <span data-i18n="cnt_email_lbl">Email:</span></strong> <a href="mailto:vardhmaansolar@gmail.com">vardhmaansolar@gmail.com</a></div>
+            </div>
+          </div>
+          <p style="font-size:0.82rem; margin:20px 0 0; opacity:0.85;" data-i18n="cnt_note">No public pricing—only transparent, tailored quotes based on your exact requirement.</p>
+        </div>
+
+        <div class="form-panel">
+          <div class="tabs">
+            <button type="button" class="tab-btn active" id="tab-install" onclick="selectFormTab('install')" data-i18n="tab_install">Installation / Service</button>
+            <button type="button" class="tab-btn" id="tab-trade" onclick="selectFormTab('trade')" data-i18n="tab_trade">Fitter / B2B Trade</button>
+          </div>
+
+          <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)">
+            <input type="hidden" id="enquiryCategory" value="Installation / Service" />
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="custName" data-i18n="f_name">Your Name *</label>
+                <input type="text" id="custName" required placeholder="e.g. Rajesh Sharma" />
+              </div>
+              <div class="field">
+                <label for="custPhone" data-i18n="f_phone">Phone / WhatsApp *</label>
+                <input type="tel" id="custPhone" required placeholder="+91 98XXXXXXXX" />
+              </div>
+
+              <div class="field">
+                <label for="custLocation" data-i18n="f_loc">Area / City *</label>
+                <input type="text" id="custLocation" required value="Kota, Rajasthan" />
+              </div>
+              <div class="field">
+                <label for="serviceType" data-i18n="f_type">Requirement Type *</label>
+                <select id="serviceType" required></select>
+              </div>
+
+              <div class="field full" id="companyField" style="display:none;">
+                <label for="companyName" data-i18n="f_company">Fitter / Business Name (Optional)</label>
+                <input type="text" id="companyName" placeholder="e.g. Sharma Solar Works" />
+              </div>
+
+              <div class="field full">
+                <label for="custDetails" data-i18n="f_msg">Details (kW Size, Monthly Bill, or Component List) *</label>
+                <textarea id="custDetails" rows="3" required placeholder="Tell us what you need and we will send a custom quote..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submitBtn" data-i18n="f_submit">Submit &amp; Send on WhatsApp</button>
+            </div>
+            <div id="formStatus" class="status-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff; font-size:1.05rem;">Vardhmaan Green Energy Solutions Pvt. Ltd.</strong>
+          <p style="margin-top:4px;" data-i18n="ftr_tag">Solar Panel Fitting, Maintenance &amp; B2B Component Trading • Kota, Rajasthan</p>
+        </div>
+        <div>
+          <a href="tel:+917340067447">+91 73400 67447</a> &nbsp;|&nbsp;
+          <a href="mailto:vardhmaansolar@gmail.com">vardhmaansolar@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> Vardhmaan Green Energy Solutions Pvt. Ltd. <span data-i18n="ftr_rights">All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="wa-float" href="https://wa.me/917340067447?text=Hello%20Vardhmaan%20Green%20Energy%2C%20I%20would%20like%20to%20request%20a%20solar%20quote." target="_blank" rel="noopener">
+    <span>💬</span> <span data-i18n="wa_btn">WhatsApp Us</span>
+  </a>
+
+  <script>
+    // =========================================================
+    // 1. CONFIGURATION: Paste your Google Apps Script Web App URL here
+    // =========================================================
+    const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE";
+    const WHATSAPP_NUMBER = "917340067447";
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // =========================================================
+    // 2. BILINGUAL DICTIONARY (English + Hindi)
+    // =========================================================
+    let currentLang = "en";
+    const translations = {
+      en: {
+        topbar_area: "Serving Kota, Rajasthan & Nearby Districts",
+        brand_sub: "Solutions Pvt. Ltd. • Kota",
+        nav_services: "Services",
+        nav_trading: "Fitter Trading",
+        nav_calc: "Solar Estimator",
+        nav_contact: "Request Quote",
+        hero_badge: "☀️ Trusted Solar Fitters & Component Traders in Kota",
+        hero_title: "Complete Solar Installations & Wholesale Components for Kota",
+        hero_desc: "From rooftop residential & commercial solar systems to monthly maintenance, battery/inverter replacement, and bulk component trading for fellow solar installers—custom quotes tailored to your exact need.",
+        cta_quote: "Request Custom Quote",
+        cta_trade: "B2B Fitter Supply",
+        trust_1_t: "Residential & Commercial",
+        trust_1_s: "End-to-end rooftop fitting",
+        trust_2_t: "B2B Component Trading",
+        trust_2_s: "Supplying local fitters",
+        trust_3_t: "Monthly Service & AMC",
+        trust_3_s: "Fast support in Kota",
+        calc_title: "Kota Solar System Estimator",
+        calc_sub: "Slide to match your monthly electricity bill to estimate the right kW size.",
+        calc_bill_label: "Monthly Electricity Bill",
+        calc_size_label: "Recommended Size",
+        calc_roof_label: "Approx. Roof Space",
+        calc_units_label: "Est. Monthly Units",
+        calc_price_label: "System Pricing",
+        price_on_req: "On Request",
+        calc_note: "Note: Pricing depends on panel brand, structure height, and net-metering. PM Surya Ghar subsidy guidance available for eligible homes.",
+        calc_btn: "Get Exact Quote for This Size",
+        srv_eyebrow: "What We Do",
+        srv_title: "Complete Solar Solutions Under One Roof",
+        srv_sub: "All installations, replacements, and maintenance plans are quoted after reviewing your site or requirement.",
+        s1_t: "Residential Rooftop Solar",
+        s1_d: "On-grid, off-grid, and hybrid solar installations for homes in Kota with JVVNL net-metering coordination.",
+        s2_t: "Commercial & Institutional",
+        s2_d: "High-efficiency solar systems for coaching institutes, hostels, shops, hospitals, factories, and offices.",
+        s3_t: "Battery & Inverter Replacement",
+        s3_d: "Quick replacement and upgrades for solar inverters, tubular/lithium batteries, and backup units.",
+        s4_t: "Monthly Maintenance & Cleaning",
+        s4_d: "Scheduled panel cleaning, loose connection checks, inverter health inspection, and fault repair.",
+        s5_t: "Solar Component Trading",
+        s5_d: "Reliable component supply for smaller solar fitters and contractors—panels, inverters, structures, and BOS items.",
+        s6_t: "Site Survey & System Upgrades",
+        s6_d: "Free initial guidance for expanding existing kW capacity or shifting old solar setups safely.",
+        price_on_req_tag: "Price on Request",
+        trd_eyebrow: "For Solar Fitters & Contractors",
+        trd_title: "B2B Wholesale Solar Component Trading",
+        trd_sub: "Are you a small-scale solar fitter or electrician? Source all solar components from one reliable local partner in Kota. Rates are shared privately on request.",
+        tr1_t: "Solar Panels",
+        tr1_d: "Mono PERC, Bifacial & TOPCon modules in standard and bulk quantities.",
+        tr2_t: "Inverters & Batteries",
+        tr2_d: "On-grid, off-grid, hybrid inverters and solar batteries from trusted brands.",
+        tr3_t: "BOS & Protection",
+        tr3_d: "ACDB, DCDB, MC4 connectors, DC/AC cables, earthing kits & lightning arresters.",
+        tr4_t: "Mounting Structures",
+        tr4_d: "GI / HDG elevated structures, clamps, rails, and fasteners ready for site work.",
+        trd_box_t: "Need Today's Fitter / Dealer Rate List?",
+        trd_box_d: "Send your component list via the Trade Enquiry tab or WhatsApp for confidential B2B rates.",
+        trd_btn: "Open Trade Enquiry Form",
+        cnt_title: "Get Your Custom Quote",
+        cnt_desc: "Submit your details below. Every enquiry is logged in our system, emailed to our team, and can be sent straight to WhatsApp for faster response.",
+        cnt_addr_lbl: "Service Area:",
+        cnt_phone_lbl: "Phone / WhatsApp:",
+        cnt_email_lbl: "Email:",
+        cnt_note: "No public pricing—only transparent, tailored quotes based on your exact requirement.",
+        tab_install: "Installation / Service",
+        tab_trade: "Fitter / B2B Trade",
+        f_name: "Your Name *",
+        f_phone: "Phone / WhatsApp *",
+        f_loc: "Area / City *",
+        f_type: "Requirement Type *",
+        f_company: "Fitter / Business Name (Optional)",
+        f_msg: "Details (kW Size, Monthly Bill, or Component List) *",
+        f_submit: "Submit & Send on WhatsApp",
+        ftr_tag: "Solar Panel Fitting, Maintenance & B2B Component Trading • Kota, Rajasthan",
+        ftr_rights: "All rights reserved.",
+        wa_btn: "WhatsApp Us"
+      },
+      hi: {
+        topbar_area: "कोटा, राजस्थान और आसपास के क्षेत्रों में सेवा उपलब्ध",
+        brand_sub: "सॉल्यूशंस प्रा. लि. • कोटा",
+        nav_services: "सेवाएं",
+        nav_trading: "फ़िटर ट्रेडिंग",
+        nav_calc: "सोलर अनुमान",
+        nav_contact: "कोटेशन मांगें",
+        hero_badge: "☀️ कोटा के विश्वसनीय सोलर फ़िटर और कंपोनेंट ट्रेडर",
+        hero_title: "कोटा के लिए संपूर्ण सोलर इंस्टॉलेशन और होलसेल कंपोनेंट्स",
+        hero_desc: "घरेलू और कमर्शियल रूफटॉप सोलर लगाने से लेकर मासिक सर्विस, बैटरी/इन्वर्टर रिप्लेसमेंट और छोटे सोलर फ़िटर्स के लिए थोक सप्लाई तक—आपकी जरूरत के अनुसार कस्टम कोटेशन पाएं।",
+        cta_quote: "कस्टम कोटेशन मांगें",
+        cta_trade: "B2B फ़िटर सप्लाई",
+        trust_1_t: "घरेलू और कमर्शियल",
+        trust_1_s: "संपूर्ण रूफटॉप फ़िटिंग",
+        trust_2_t: "B2B कंपोनेंट ट्रेडिंग",
+        trust_2_s: "लोकल फ़िटर्स को सप्लाई",
+        trust_3_t: "मासिक सर्विस और AMC",
+        trust_3_s: "कोटा में तेज़ सहायता",
+        calc_title: "कोटा सोलर सिस्टम कैलकुलेटर",
+        calc_sub: "सही kW क्षमता जानने के लिए अपने मासिक बिजली बिल का अनुमान चुनें।",
+        calc_bill_label: "मासिक बिजली बिल",
+        calc_size_label: "सुझाई गई क्षमता",
+        calc_roof_label: "लगभग छत की जगह",
+        calc_units_label: "अनुमानित मासिक यूनिट",
+        calc_price_label: "सिस्टम की कीमत",
+        price_on_req: "अनुरोध पर (On Request)",
+        calc_note: "नोट: कीमत पैनल ब्रांड, स्ट्रक्चर की ऊंचाई और नेट-मीटरिंग पर निर्भर करती है। पात्र घरों के लिए पीएम सूर्य घर सब्सिडी मार्गदर्शन उपलब्ध है।",
+        calc_btn: "इस साइज का सटीक कोटेशन लें",
+        srv_eyebrow: "हमारी सेवाएं",
+        srv_title: "एक ही छत के नीचे संपूर्ण सोलर समाधान",
+        srv_sub: "सभी इंस्टॉलेशन, रिप्लेसमेंट और मेंटेनेंस प्लान के रेट आपकी साइट और जरूरत देखने के बाद दिए जाते हैं।",
+        s1_t: "घरेलू रूफटॉप सोलर",
+        s1_d: "कोटा के घरों के लिए ऑन-ग्रिड, ऑफ-ग्रिड और हाइब्रिड सोलर सिस्टम, JVVNL नेट-मीटरिंग सहायता सहित।",
+        s2_t: "कमर्शियल और संस्थान",
+        s2_d: "कोचिंग संस्थान, हॉस्टल, दुकानों, अस्पतालों, फैक्ट्रियों और ऑफिस के लिए उच्च क्षमता वाले सोलर सिस्टम।",
+        s3_t: "बैटरी और इन्वर्टर रिप्लेसमेंट",
+        s3_d: "सोलर इन्वर्टर, ट्यूबलर/लिथियम बैटरी और बैकअप सिस्टम की त्वरित रिप्लेसमेंट और अपग्रेड सेवा।",
+        s4_t: "मासिक मेंटेनेंस और सफाई",
+        s4_d: "नियमित पैनल सफाई, कनेक्शन जांच, इन्वर्टर हेल्थ चेक और फॉल्ट रिपेयरिंग।",
+        s5_t: "सोलर कंपोनेंट ट्रेडिंग",
+        s5_d: "छोटे सोलर फ़िटर्स और कॉन्ट्रैक्टर्स के लिए सभी सोलर पैनल, इन्वर्टर, स्ट्रक्चर और BOS सामान की सप्लाई।",
+        s6_t: "साइट सर्वे और सिस्टम अपग्रेड",
+        s6_d: "मौजूदा kW क्षमता बढ़ाने या पुराने सोलर सेटअप को सुरक्षित रूप से शिफ्ट करने की सुविधा।",
+        price_on_req_tag: "कीमत अनुरोध पर",
+        trd_eyebrow: "सोलर फ़िटर्स और कॉन्ट्रैक्टर्स के लिए",
+        trd_title: "B2B होलसेल सोलर कंपोनेंट ट्रेडिंग",
+        trd_sub: "क्या आप एक सोलर फ़िटर या इलेक्ट्रीशियन हैं? कोटा में एक विश्वसनीय पार्टनर से सभी सोलर कंपोनेंट प्राप्त करें। डीलर रेट केवल अनुरोध पर साझा किए जाते हैं।",
+        tr1_t: "सोलर पैनल",
+        tr1_d: "Mono PERC, Bifacial और TOPCon पैनल सिंगल व बल्क मात्रा में।",
+        tr2_t: "इन्वर्टर और बैटरी",
+        tr2_d: "भरोसेमंद ब्रांड्स के ऑन-ग्रिड, ऑफ-ग्रिड, हाइब्रिड इन्वर्टर और सोलर बैटरी।",
+        tr3_t: "BOS और सुरक्षा सामान",
+        tr3_d: "ACDB, DCDB, MC4 कनेक्टर, DC/AC केबल, अर्थिंग किट और लाइटनिंग अरेस्टर।",
+        tr4_t: "माउंटिंग स्ट्रक्चर",
+        tr4_d: "GI / HDG एलिवेटेड स्ट्रक्चर, क्लैंप, रेल और सभी फास्टनर्स।",
+        trd_box_t: "आज की फ़िटर / डीलर रेट लिस्ट चाहिए?",
+        trd_box_d: "गोपनीय B2B रेट्स के लिए ट्रेड फॉर्म या व्हाट्सऐप पर अपनी लिस्ट भेजें।",
+        trd_btn: "ट्रेड इन्क्वायरी फॉर्म खोलें",
+        cnt_title: "अपना कस्टम कोटेशन प्राप्त करें",
+        cnt_desc: "नीचे अपनी जानकारी भरें। हर इन्क्वायरी हमारे सिस्टम व ईमेल पर दर्ज होती है और तुरंत व्हाट्सऐप पर भी भेजी जा सकती है।",
+        cnt_addr_lbl: "सेवा क्षेत्र:",
+        cnt_phone_lbl: "फ़ोन / व्हाट्सऐप:",
+        cnt_email_lbl: "ईमेल:",
+        cnt_note: "सार्वजनिक रेट नहीं—आपकी जरूरत के अनुसार पारदर्शी और सटीक कोटेशन।",
+        tab_install: "इंस्टॉलेशन / सर्विस",
+        tab_trade: "फ़िटर / B2B ट्रेड",
+        f_name: "आपका नाम *",
+        f_phone: "फ़ोन / व्हाट्सऐप नंबर *",
+        f_loc: "क्षेत्र / शहर *",
+        f_type: "आवश्यकता का प्रकार *",
+        f_company: "फ़िटर / बिज़नेस का नाम (वैकल्पिक)",
+        f_msg: "विवरण (kW साइज, मासिक बिल, या सामान की लिस्ट) *",
+        f_submit: "सबमिट करें और व्हाट्सऐप पर भेजें",
+        ftr_tag: "सोलर पैनल फ़िटिंग, मेंटेनेंस और B2B कंपोनेंट ट्रेडिंग • कोटा, राजस्थान",
+        ftr_rights: "सर्वाधिकार सुरक्षित।",
+        wa_btn: "व्हाट्सऐप करें"
+      }
+    };
+
+    const formOptions = {
+      install: {
+        en: ["Residential Rooftop Solar", "Commercial Solar System", "Battery / Inverter Replacement", "Monthly Maintenance / AMC", "Site Survey / Upgrade"],
+        hi: ["घरेलू रूफटॉप सोलर", "कमर्शियल सोलर सिस्टम", "बैटरी / इन्वर्टर रिप्लेसमेंट", "मासिक मेंटेनेंस / AMC", "साइट सर्वे / अपग्रेड"]
+      },
+      trade: {
+        en: ["Solar Panels (Bulk)", "Inverters & Batteries", "Mounting Structures", "BOS (ACDB/DCDB/Cables/Earthing)", "Complete System Kit for Fitter"],
+        hi: ["सोलर पैनल (बल्क)", "इन्वर्टर और बैटरी", "माउंटिंग स्ट्रक्चर", "BOS (ACDB/DCDB/केबल/अर्थिंग)", "फ़िटर के लिए पूरा सिस्टम किट"]
+      }
+    };
+
+    let activeTab = "install";
+
+    function toggleLanguage() {
+      currentLang = currentLang === "en" ? "hi" : "en";
+      document.getElementById("langToggle").textContent = currentLang === "en" ? "हिंदी" : "English";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+      populateSelect();
+    }
+
+    function populateSelect() {
+      const sel = document.getElementById("serviceType");
+      sel.innerHTML = "";
+      formOptions[activeTab][currentLang].forEach(opt => {
+        const o = document.createElement("option");
+        o.value = opt;
+        o.textContent = opt;
+        sel.appendChild(o);
+      });
+    }
+
+    function selectFormTab(tab) {
+      activeTab = tab;
+      document.getElementById("tab-install").classList.toggle("active", tab === "install");
+      document.getElementById("tab-trade").classList.toggle("active", tab === "trade");
+      document.getElementById("enquiryCategory").value = tab === "install" ? "Installation / Service" : "Fitter / B2B Trade";
+      document.getElementById("companyField").style.display = tab === "trade" ? "flex" : "none";
+      populateSelect();
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // =========================================================
+    // 3. KOTA SOLAR ESTIMATOR LOGIC
+    // =========================================================
+    function updateCalc() {
+      const bill = Number(document.getElementById("billSlider").value);
+      document.getElementById("billDisplay").textContent = "₹" + bill.toLocaleString("en-IN");
+      const kw = Math.max(1, Math.round((bill / 1500) * 10) / 10);
+      const roundedKw = kw < 2 ? Math.ceil(kw) : Math.round(kw);
+      document.getElementById("kwOutput").textContent = roundedKw + " kW";
+      document.getElementById("roofOutput").textContent = (roundedKw * 100) + " sq. ft.";
+      document.getElementById("unitsOutput").textContent = (roundedKw * 120) + " Units";
+    }
+
+    function prefillFromCalc() {
+      const bill = document.getElementById("billDisplay").textContent;
+      const kw = document.getElementById("kwOutput").textContent;
+      selectFormTab("install");
+      document.getElementById("custDetails").value =
+        `Estimated Requirement: ${kw} system (Monthly electricity bill approx. ${bill}). Please share a custom quote.`;
+    }
+
+    // =========================================================
+    // 4. FORM SUBMISSION -> GOOGLE SHEET + EMAIL + WHATSAPP
+    // =========================================================
+    async function handleEnquirySubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitBtn");
+      const status = document.getElementById("formStatus");
+      status.className = "status-msg";
+      status.style.display = "none";
+
+      const payload = {
+        category: document.getElementById("enquiryCategory").value,
+        name: document.getElementById("custName").value.trim(),
+        phone: document.getElementById("custPhone").value.trim(),
+        location: document.getElementById("custLocation").value.trim(),
+        requirement: document.getElementById("serviceType").value,
+        company: document.getElementById("companyName").value.trim() || "-",
+        details: document.getElementById("custDetails").value.trim(),
+        timestamp: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })
+      };
+
+      btn.disabled = true;
+      btn.textContent = currentLang === "en" ? "Sending..." : "भेजा जा रहा है...";
+
+      // 1) Send to Google Sheet + Email via Google Apps Script (if configured)
+      if (GOOGLE_SCRIPT_URL && !GOOGLE_SCRIPT_URL.includes("PASTE_YOUR")) {
+        try {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+        } catch (err) {
+          console.error("Sheet submission warning:", err);
+        }
+      }
+
+      // 2) Open WhatsApp with pre-filled enquiry
+      const waText =
+        `*New Solar Enquiry - Vardhmaan Green Energy*%0A` +
+        `Category: ${encodeURIComponent(payload.category)}%0A` +
+        `Name: ${encodeURIComponent(payload.name)}%0A` +
+        `Phone: ${encodeURIComponent(payload.phone)}%0A` +
+        `Area: ${encodeURIComponent(payload.location)}%0A` +
+        `Requirement: ${encodeURIComponent(payload.requirement)}%0A` +
+        `Business/Fitter: ${encodeURIComponent(payload.company)}%0A` +
+        `Details: ${encodeURIComponent(payload.details)}`;
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+      window.open(waUrl, "_blank");
+
+      status.className = "status-msg success";
+      status.style.display = "block";
+      status.textContent = currentLang === "en"
+        ? "Thank you! Your enquiry has been recorded and opened in WhatsApp. Our Kota team will contact you shortly."
+        : "धन्यवाद! आपकी जानकारी दर्ज हो गई है और व्हाट्सऐप खुल गया है। हमारी कोटा टीम जल्द आपसे संपर्क करेगी।";
+
+      btn.disabled = false;
+      btn.textContent = translations[currentLang].f_submit;
+      document.getElementById("enquiryForm").reset();
+      document.getElementById("custLocation").value = "Kota, Rajasthan";
+    }
+
+    // Initialize defaults
+    populateSelect();
+    updateCalc();
+  </script>
+</body>
+</html>
