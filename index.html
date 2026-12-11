@@ -625,7 +625,7 @@
     footer {
       background: #071b2d;
       color: #c7d9e8;
-      padding: 40px 0 24px;
+      padding: 40px 0 110px;
       font-size: 0.9rem;
     }
     .footer-grid {
@@ -639,21 +639,46 @@
     }
     .footer-bottom { padding-top: 18px; text-align: center; font-size: 0.82rem; color: #8da6bc; }
 
-    /* Floating WhatsApp */
-    .wa-float {
+    /* Floating Call Now & WhatsApp Buttons */
+    .floating-actions {
       position: fixed;
-      right: 20px;
-      bottom: 20px;
+      right: 18px;
+      bottom: 18px;
       z-index: 99;
-      background: #16a34a;
-      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+    .call-float, .wa-float {
       padding: 12px 18px;
       border-radius: 999px;
       font-weight: 700;
-      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.35);
-      display: flex;
+      font-size: 0.92rem;
+      display: inline-flex;
       align-items: center;
       gap: 8px;
+      color: #fff;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .call-float:hover, .wa-float:hover {
+      transform: translateY(-2px);
+    }
+    .call-float {
+      background: linear-gradient(135deg, #0b5fa5, #1ea1f2);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 26px rgba(14, 118, 199, 0.42);
+      animation: callPulse 2.4s infinite;
+    }
+    .wa-float {
+      background: linear-gradient(135deg, #15803d, #22c55e);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.38);
+    }
+    @keyframes callPulse {
+      0% { box-shadow: 0 0 0 0 rgba(30, 161, 242, 0.55), 0 10px 26px rgba(14, 118, 199, 0.42); }
+      70% { box-shadow: 0 0 0 12px rgba(30, 161, 242, 0), 0 10px 26px rgba(14, 118, 199, 0.42); }
+      100% { box-shadow: 0 0 0 0 rgba(30, 161, 242, 0), 0 10px 26px rgba(14, 118, 199, 0.42); }
     }
 
     /* Responsive + Clean Mobile Hero Photos */
@@ -679,7 +704,6 @@
       .nav-links.open { display: flex; }
       .menu-toggle { display: inline-block; }
 
-      /* Switch from stretched vertical background to clean 16:9 photo frame on mobile */
       .hero {
         padding: 20px 0 44px;
         min-height: auto;
@@ -832,7 +856,7 @@
         <img src="commercial.jpg" alt="Commercial rooftop solar panels" class="mobile-slide-img active" id="mSlideCommercial" />
         <img src="residential.jpg" alt="Residential rooftop solar panels" class="mobile-slide-img" id="mSlideResidential" />
         <div class="mobile-slide-scrim"></div>
-        <span class="mobile-slide-caption" id="mSlideLabel">🏢 Commercial Solar Example</span>
+        <span class="mobile-slide-caption" id="mSlideLabel">🏢 Commercial Solar Rooftop</span>
       </div>
 
       <div class="hero-grid">
@@ -1125,10 +1149,15 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a class="wa-float" href="https://wa.me/917340067447?text=Hello%20Vardhmaan%20Green%20Energy%2C%20I%20would%20like%20to%20request%20a%20solar%20quote." target="_blank" rel="noopener">
-    <span>💬</span> <span data-i18n="wa_btn">WhatsApp Us</span>
-  </a>
+  <!-- Floating Call Now & WhatsApp Buttons -->
+  <div class="floating-actions">
+    <a class="call-float" href="tel:+917340067447" aria-label="Call Now 7340067447">
+      <span>📞</span> <span data-i18n="call_btn">Call Now • 7340067447</span>
+    </a>
+    <a class="wa-float" href="https://wa.me/917340067447?text=Hello%20Vardhmaan%20Green%20Energy%2C%20I%20would%20like%20to%20request%20a%20solar%20quote." target="_blank" rel="noopener">
+      <span>💬</span> <span data-i18n="wa_btn">WhatsApp Us</span>
+    </a>
+  </div>
 
   <script>
     // =========================================================
@@ -1148,13 +1177,10 @@
 
     function setHeroSlide(index, resetTimer = true) {
       currentSlide = index;
-      // Desktop background slides
       document.getElementById("slideCommercial").classList.toggle("active", index === 0);
       document.getElementById("slideResidential").classList.toggle("active", index === 1);
-      // Mobile crisp 16:9 slides
       document.getElementById("mSlideCommercial").classList.toggle("active", index === 0);
       document.getElementById("mSlideResidential").classList.toggle("active", index === 1);
-      // Pills
       document.getElementById("pillComm").classList.toggle("active", index === 0);
       document.getElementById("pillRes").classList.toggle("active", index === 1);
       updateMobileSlideLabel();
@@ -1266,6 +1292,7 @@
         f_submit: "Submit & Send on WhatsApp",
         ftr_tag: "Solar Panel Fitting, Maintenance & B2B Component Trading • Kota, Rajasthan",
         ftr_rights: "All rights reserved.",
+        call_btn: "Call Now • 7340067447",
         wa_btn: "WhatsApp Us"
       },
       hi: {
@@ -1356,6 +1383,7 @@
         f_submit: "सबमिट करें और व्हाट्सऐप पर भेजें",
         ftr_tag: "सोलर पैनल फ़िटिंग, मेंटेनेंस और B2B कंपोनेंट ट्रेडिंग • कोटा, राजस्थान",
         ftr_rights: "सर्वाधिकार सुरक्षित।",
+        call_btn: "अभी कॉल करें • 7340067447",
         wa_btn: "व्हाट्सऐप करें"
       }
     };
