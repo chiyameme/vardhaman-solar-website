@@ -5,15 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vardhmaan Green Energy Solutions Pvt. Ltd. | Solar Installation & Trading in Kota</title>
   <meta name="description" content="Vardhmaan Green Energy Solutions Pvt. Ltd. - Residential & Commercial Solar Installation, Monthly Maintenance, Battery & Inverter Replacement, and Wholesale Solar Component Trading in Kota, Rajasthan." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --blue: #0e76c7;
-      --blue-bright: #1ea1f2;
+      --blue-bright: #25a4f5;
       --blue-dark: #094f8a;
       --green: #00a86b;
+      --green-bright: #34d399;
       --green-dark: #007d56;
       --bg: #f6fafc;
       --surface: #ffffff;
@@ -52,7 +55,7 @@
     .topbar-links { display: flex; gap: 18px; flex-wrap: wrap; }
     .topbar-links a:hover { color: #5ce1a8; }
 
-    /* Header / Navbar */
+    /* Header / Navbar (Sleek & Clean) */
     header {
       position: sticky;
       top: 0;
@@ -65,41 +68,39 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 0;
+      padding: 10px 0;
       gap: 16px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
     .brand-logo-img, .brand-logo-svg {
-      width: 56px;
-      height: 52px;
+      width: 44px;
+      height: 40px;
       object-fit: contain;
       flex-shrink: 0;
     }
     .brand-text strong {
       display: block;
-      font-size: 1.28rem;
+      font-size: 1.08rem;
       font-weight: 800;
       color: var(--blue-dark);
       line-height: 1.15;
-      letter-spacing: -0.2px;
     }
     .brand-text span {
       display: block;
-      font-size: 0.82rem;
+      font-size: 0.76rem;
       color: var(--green-dark);
       font-weight: 700;
-      letter-spacing: 0.3px;
     }
     .nav-links {
       display: flex;
       align-items: center;
       gap: 22px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
     .nav-links a:hover { color: var(--blue); }
     .nav-actions { display: flex; align-items: center; gap: 10px; }
@@ -109,7 +110,7 @@
       background: #eef7fe;
       color: var(--blue-dark);
       font-weight: 700;
-      padding: 8px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
       cursor: pointer;
       font-size: 0.85rem;
@@ -155,9 +156,9 @@
     .hero {
       position: relative;
       overflow: hidden;
-      padding: 50px 0 60px;
+      padding: 40px 0 60px;
       background: #0a2d4d;
-      min-height: 620px;
+      min-height: 650px;
     }
     .hero-bg-slideshow {
       position: absolute;
@@ -177,58 +178,113 @@
     .hero-slide.slide-residential { background-image: url('residential.jpg'); }
     .hero-slide.active { opacity: 1; }
 
-    /* Light dark-tinted scrim so the solar roof photos look vivid & text pops */
     .hero-overlay {
       position: absolute;
       inset: 0;
       z-index: 1;
       background: linear-gradient(
         105deg,
-        rgba(5, 23, 41, 0.72) 0%,
-        rgba(5, 23, 41, 0.46) 55%,
-        rgba(5, 23, 41, 0.24) 100%
+        rgba(5, 23, 41, 0.74) 0%,
+        rgba(5, 23, 41, 0.48) 55%,
+        rgba(5, 23, 41, 0.26) 100%
       );
       pointer-events: none;
     }
+    .hero-content { position: relative; z-index: 2; }
 
-    .hero-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    /* Strong Branding Intro Banner */
-    .hero-brand-lockup {
+    /* Flagship Dark-Glass Brand Centerpiece (Distinct from Navbar) */
+    .hero-brand-showcase {
       display: flex;
       align-items: center;
-      gap: 18px;
-      background: rgba(255, 255, 255, 0.93);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.7);
-      border-radius: 16px;
-      padding: 16px 22px;
-      margin-bottom: 24px;
-      box-shadow: 0 12px 32px rgba(4, 18, 34, 0.22);
+      justify-content: space-between;
+      gap: 24px;
+      background: linear-gradient(120deg, rgba(6, 26, 46, 0.84), rgba(7, 54, 62, 0.80));
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(92, 225, 168, 0.35);
+      border-radius: 20px;
+      padding: 22px 26px;
+      margin-bottom: 28px;
+      box-shadow: 0 18px 44px rgba(2, 12, 24, 0.38);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-brand-showcase::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--blue-bright), var(--green-bright));
+    }
+    .hero-brand-left {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .hero-emblem {
+      width: 96px;
+      height: 96px;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 10px 28px rgba(0, 168, 107, 0.28), 0 0 0 3px rgba(37, 164, 245, 0.35);
     }
     .hero-brand-logo {
-      width: 82px;
-      height: 76px;
+      width: 100%;
+      height: 100%;
       object-fit: contain;
-      flex-shrink: 0;
     }
-    .hero-brand-name {
-      font-size: clamp(1.35rem, 2.5vw, 2.05rem);
+    .hero-brand-kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      color: #6ee7b7;
+      margin-bottom: 4px;
+    }
+    .hero-brand-title {
+      font-size: clamp(1.55rem, 3.2vw, 2.55rem);
       font-weight: 900;
-      line-height: 1.15;
-      background: linear-gradient(120deg, var(--blue-dark), var(--blue), var(--green-dark));
+      color: #ffffff;
+      line-height: 1.08;
+      letter-spacing: -0.4px;
+    }
+    .hero-brand-title span {
+      display: block;
+      font-size: clamp(1rem, 1.8vw, 1.35rem);
+      font-weight: 800;
+      background: linear-gradient(90deg, #60c5ff, #5eead4);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
+      margin-top: 3px;
     }
-    .hero-brand-sub {
-      font-size: 0.95rem;
+    .hero-brand-tagline {
+      font-size: 0.94rem;
+      color: #d6e9f7;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+    .hero-brand-chips {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .brand-chip {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ecf7ff;
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
       font-weight: 700;
-      color: var(--green-dark);
-      margin-top: 4px;
+      white-space: nowrap;
     }
 
     .hero-grid {
@@ -257,7 +313,7 @@
     }
     .slide-switch {
       display: inline-flex;
-      background: rgba(7, 26, 46, 0.75);
+      background: rgba(7, 26, 46, 0.78);
       backdrop-filter: blur(6px);
       padding: 4px;
       border-radius: 999px;
@@ -275,21 +331,18 @@
       cursor: pointer;
       transition: 0.2s;
     }
-    .slide-pill-btn.active {
-      background: #ffffff;
-      color: var(--blue-dark);
-    }
+    .slide-pill-btn.active { background: #ffffff; color: var(--blue-dark); }
 
     .hero h1 {
-      font-size: clamp(1.95rem, 3.4vw, 2.8rem);
-      line-height: 1.15;
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      line-height: 1.16;
       color: #ffffff;
       margin-bottom: 14px;
       font-weight: 800;
       text-shadow: 0 3px 16px rgba(0, 0, 0, 0.45);
     }
     .hero-lead {
-      font-size: 1.06rem;
+      font-size: 1.04rem;
       color: #f0f7fc;
       margin-bottom: 24px;
       font-weight: 500;
@@ -301,22 +354,22 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
       padding: 16px;
-      background: rgba(255, 255, 255, 0.93);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(8px);
       border-radius: 12px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
     }
-    .trust-item strong { display: block; color: var(--blue-dark); font-size: 1rem; }
+    .trust-item strong { display: block; color: var(--blue-dark); font-size: 0.98rem; }
     .trust-item span { font-size: 0.82rem; color: var(--muted); }
 
     /* Hero Calculator Card */
     .calc-card {
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.85);
       border-radius: var(--radius);
       padding: 26px;
-      box-shadow: 0 18px 40px rgba(4, 18, 34, 0.25);
+      box-shadow: 0 18px 40px rgba(4, 18, 34, 0.28);
     }
     .calc-card h3 { color: var(--blue-dark); margin-bottom: 6px; font-size: 1.24rem; }
     .calc-card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
@@ -415,7 +468,7 @@
       gap: 16px;
     }
 
-    /* Form Section */
+    /* Form Section + Integrated Requirement Sliders */
     .form-wrap {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -423,7 +476,7 @@
       box-shadow: var(--shadow);
       overflow: hidden;
       display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
+      grid-template-columns: 0.85fr 1.15fr;
     }
     .form-info {
       background: linear-gradient(160deg, var(--blue-dark), var(--green-dark));
@@ -453,8 +506,55 @@
     }
     .tab-btn.active { background: #fff; color: var(--blue-dark); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
 
+    .form-slider-box {
+      background: #f2f8fc;
+      border: 1.5px solid #cfe3f2;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .form-slider-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .slider-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .mini-slider-lbl {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #20374c;
+      margin-bottom: 6px;
+    }
+    .mini-slider-lbl strong { color: var(--blue-dark); font-size: 0.95rem; }
+    .slider-summary-pill {
+      margin-top: 12px;
+      background: #ffffff;
+      border: 1px solid #d5e7f4;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
     .field.full { grid-column: 1 / -1; }
     .field label { font-size: 0.85rem; font-weight: 600; color: #20374c; }
     .field input, .field select, .field textarea {
@@ -514,6 +614,8 @@
 
     /* Responsive */
     @media (max-width: 960px) {
+      .hero-brand-showcase { flex-direction: column; align-items: flex-start; }
+      .hero-brand-chips { flex-direction: row; flex-wrap: wrap; }
       .hero-grid, .form-wrap { grid-template-columns: 1fr; }
       .grid-3 { grid-template-columns: 1fr 1fr; }
       .trade-grid { grid-template-columns: 1fr 1fr; }
@@ -532,10 +634,9 @@
       }
       .nav-links.open { display: flex; }
       .menu-toggle { display: inline-block; }
-      .hero-brand-lockup { flex-direction: column; align-items: flex-start; padding: 14px 16px; }
-      .hero-brand-logo { width: 64px; height: 60px; }
-      .brand-text strong { font-size: 1.05rem; }
-      .grid-3, .trade-grid, .form-grid, .trust-row { grid-template-columns: 1fr; }
+      .hero-brand-left { flex-direction: column; align-items: flex-start; gap: 14px; }
+      .hero-emblem { width: 76px; height: 76px; }
+      .grid-3, .trade-grid, .form-grid, .trust-row, .slider-pair { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -588,7 +689,7 @@
 
         <div class="brand-text">
           <strong>Vardhmaan Green Energy</strong>
-          <span data-i18n="brand_sub">Solutions Pvt. Ltd. • Kota, Rajasthan</span>
+          <span data-i18n="brand_sub">Kota, Rajasthan</span>
         </div>
       </a>
 
@@ -615,48 +716,61 @@
     <div class="hero-overlay" aria-hidden="true"></div>
 
     <div class="container hero-content">
-      <!-- Bold Brand Introduction Banner -->
-      <div class="hero-brand-lockup">
-        <img src="logo.png" alt="Vardhmaan Green Energy Solutions Logo" class="hero-brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-        <svg style="display:none;" class="hero-brand-logo" viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="blueGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#25a4f5"/>
-              <stop offset="100%" stop-color="#0b67b2"/>
-            </linearGradient>
-            <linearGradient id="greenGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#00b96b"/>
-              <stop offset="100%" stop-color="#06827c"/>
-            </linearGradient>
-            <clipPath id="leftArm2">
-              <polygon points="8,10 34,10 60,72 47,100"/>
-            </clipPath>
-          </defs>
-          <g clip-path="url(#leftArm2)">
-            <rect x="0" y="0" width="70" height="110" fill="url(#blueGrad2)"/>
-            <g stroke="#ffffff" stroke-width="2.2" opacity="0.9">
-              <line x1="21" y1="5" x2="54" y2="90"/>
-              <line x1="33" y1="5" x2="66" y2="90"/>
-              <line x1="5" y1="28" x2="55" y2="20"/>
-              <line x1="12" y1="47" x2="62" y2="39"/>
-              <line x1="19" y1="66" x2="69" y2="58"/>
-              <line x1="26" y1="85" x2="76" y2="77"/>
-            </g>
-          </g>
-          <polygon points="112,10 86,10 47,100 69,100" fill="url(#greenGrad2)"/>
-          <polygon points="112,10 86,10 68,52" fill="#18b7a5" opacity="0.45"/>
-        </svg>
+      <!-- Flagship Front Branding Showcase -->
+      <div class="hero-brand-showcase">
+        <div class="hero-brand-left">
+          <div class="hero-emblem">
+            <img src="logo.png" alt="Vardhmaan Green Energy Solutions Logo" class="hero-brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <svg style="display:none;" class="hero-brand-logo" viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="blueGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#25a4f5"/>
+                  <stop offset="100%" stop-color="#0b67b2"/>
+                </linearGradient>
+                <linearGradient id="greenGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#00b96b"/>
+                  <stop offset="100%" stop-color="#06827c"/>
+                </linearGradient>
+                <clipPath id="leftArm2">
+                  <polygon points="8,10 34,10 60,72 47,100"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#leftArm2)">
+                <rect x="0" y="0" width="70" height="110" fill="url(#blueGrad2)"/>
+                <g stroke="#ffffff" stroke-width="2.2" opacity="0.9">
+                  <line x1="21" y1="5" x2="54" y2="90"/>
+                  <line x1="33" y1="5" x2="66" y2="90"/>
+                  <line x1="5" y1="28" x2="55" y2="20"/>
+                  <line x1="12" y1="47" x2="62" y2="39"/>
+                  <line x1="19" y1="66" x2="69" y2="58"/>
+                  <line x1="26" y1="85" x2="76" y2="77"/>
+                </g>
+              </g>
+              <polygon points="112,10 86,10 47,100 69,100" fill="url(#greenGrad2)"/>
+              <polygon points="112,10 86,10 68,52" fill="#18b7a5" opacity="0.45"/>
+            </svg>
+          </div>
+          <div>
+            <span class="hero-brand-kicker" data-i18n="hero_kicker">⚡ Kota's Trusted Solar Energy &amp; Wholesale Partner</span>
+            <div class="hero-brand-title">
+              VARDHMAAN GREEN ENERGY
+              <span>SOLUTIONS PVT. LTD.</span>
+            </div>
+            <p class="hero-brand-tagline" data-i18n="hero_brand_tag">Rooftop Solar Fitting • Monthly AMC &amp; Replacements • B2B Component Trading</p>
+          </div>
+        </div>
 
-        <div>
-          <div class="hero-brand-name">Vardhmaan Green Energy Solutions Pvt. Ltd.</div>
-          <div class="hero-brand-sub" data-i18n="hero_brand_tag">Kota's Dedicated Partner for Solar Fitting, Maintenance &amp; B2B Component Trading</div>
+        <div class="hero-brand-chips">
+          <div class="brand-chip" data-i18n="chip_1">✓ Residential &amp; Commercial</div>
+          <div class="brand-chip" data-i18n="chip_2">✓ Wholesale Fitter Supply</div>
+          <div class="brand-chip" data-i18n="chip_3">✓ Kota, Rajasthan</div>
         </div>
       </div>
 
       <div class="hero-grid">
         <div>
           <div class="badge-row">
-            <span class="badge" data-i18n="hero_badge">☀️ Trusted Solar Fitters &amp; Traders • Kota</span>
+            <span class="badge" data-i18n="hero_badge">☀️ Custom Quotes Only • Price on Request</span>
             <div class="slide-switch" aria-label="Background project showcase">
               <button type="button" class="slide-pill-btn active" id="pillComm" onclick="setHeroSlide(0)" data-i18n="pill_comm">🏢 Commercial</button>
               <button type="button" class="slide-pill-btn" id="pillRes" onclick="setHeroSlide(1)" data-i18n="pill_res">🏠 Residential</button>
@@ -831,14 +945,14 @@
     </div>
   </section>
 
-  <!-- Enquiry Form Section -->
+  <!-- Enquiry Form Section with Integrated Bill & kW Sliders -->
   <section id="contact">
     <div class="container">
       <div class="form-wrap">
         <div class="form-info">
           <div>
             <h3 data-i18n="cnt_title">Get Your Custom Quote</h3>
-            <p data-i18n="cnt_desc">Submit your details below. Every enquiry is saved to our Google Sheet, emailed to our team, and opens WhatsApp for instant response.</p>
+            <p data-i18n="cnt_desc">Use the sliders to set your monthly electricity bill or required kW capacity, then submit. Every enquiry goes to our Google Sheet, Email, and WhatsApp.</p>
             <div class="contact-list">
               <div><strong>📍 <span data-i18n="cnt_addr_lbl">Service Area:</span></strong> Kota, Rajasthan</div>
               <div><strong>📞 <span data-i18n="cnt_phone_lbl">Phone / WhatsApp:</span></strong> <a href="tel:+917340067447">+91 73400 67447</a></div>
@@ -856,6 +970,33 @@
 
           <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)">
             <input type="hidden" id="enquiryCategory" value="Installation / Service" />
+
+            <!-- Interactive Requirement Sliders in Form -->
+            <div class="form-slider-box">
+              <div class="form-slider-title">
+                <span data-i18n="fs_heading">⚡ Slide to Select Your Requirement (Based on Bill)</span>
+              </div>
+              <div class="slider-pair">
+                <div>
+                  <div class="mini-slider-lbl">
+                    <span data-i18n="fs_bill_lbl">Monthly Bill</span>
+                    <strong id="formBillVal">₹3,000</strong>
+                  </div>
+                  <input type="range" id="formBillSlider" min="1000" max="50000" step="500" value="3000" oninput="onFormBillSlide()" />
+                </div>
+                <div>
+                  <div class="mini-slider-lbl">
+                    <span data-i18n="fs_kw_lbl">Solar Capacity</span>
+                    <strong id="formKwVal">3 kW</strong>
+                  </div>
+                  <input type="range" id="formKwSlider" min="1" max="50" step="1" value="3" oninput="onFormKwSlide()" />
+                </div>
+              </div>
+              <div class="slider-summary-pill">
+                <span id="formSliderSummary">Selected: 3 kW (~360 Units/mo • ~₹2,880 bill offset)</span>
+                <span data-i18n="price_on_req">Price: On Request</span>
+              </div>
+            </div>
 
             <div class="form-grid">
               <div class="field">
@@ -882,8 +1023,8 @@
               </div>
 
               <div class="field full">
-                <label for="custDetails" data-i18n="f_msg">Details (kW Size, Monthly Bill, or Component List) *</label>
-                <textarea id="custDetails" rows="3" required placeholder="Tell us what you need and we will send a custom quote..."></textarea>
+                <label for="custDetails" data-i18n="f_msg">Additional Notes or Component List (Optional)</label>
+                <textarea id="custDetails" rows="2" data-i18n-placeholder="f_msg_ph" placeholder="Optional: Roof type, preferred panel/inverter brand, or B2B component list..."></textarea>
               </div>
             </div>
 
@@ -933,7 +1074,7 @@
     // =========================================================
     // 2. HERO BACKGROUND SLIDESHOW (Commercial <-> Residential)
     // =========================================================
-    let currentSlide = 0; // 0 = Commercial, 1 = Residential
+    let currentSlide = 0;
     let slideTimer = setInterval(() => setHeroSlide(currentSlide === 0 ? 1 : 0, false), 4500);
 
     function setHeroSlide(index, resetTimer = true) {
@@ -955,15 +1096,19 @@
     const translations = {
       en: {
         topbar_area: "Serving Kota, Rajasthan & Nearby Districts",
-        brand_sub: "Solutions Pvt. Ltd. • Kota, Rajasthan",
-        hero_brand_tag: "Kota's Dedicated Partner for Solar Fitting, Maintenance & B2B Component Trading",
+        brand_sub: "Kota, Rajasthan",
+        hero_kicker: "⚡ Kota's Trusted Solar Energy & Wholesale Partner",
+        hero_brand_tag: "Rooftop Solar Fitting • Monthly AMC & Replacements • B2B Component Trading",
+        chip_1: "✓ Residential & Commercial",
+        chip_2: "✓ Wholesale Fitter Supply",
+        chip_3: "✓ Kota, Rajasthan",
         pill_comm: "🏢 Commercial",
         pill_res: "🏠 Residential",
         nav_services: "Services",
         nav_trading: "Fitter Trading",
         nav_calc: "Solar Estimator",
         nav_contact: "Request Quote",
-        hero_badge: "☀️ Trusted Solar Fitters & Traders • Kota",
+        hero_badge: "☀️ Custom Quotes Only • Price on Request",
         hero_title: "Complete Solar Installations & Wholesale Components for Kota",
         hero_desc: "From rooftop residential & commercial solar systems to monthly maintenance, battery/inverter replacement, and bulk component trading for fellow solar installers—custom quotes tailored to your exact need.",
         cta_quote: "Request Custom Quote",
@@ -1017,19 +1162,23 @@
         trd_box_d: "Send your component list via the Trade Enquiry tab or WhatsApp for confidential B2B rates.",
         trd_btn: "Open Trade Enquiry Form",
         cnt_title: "Get Your Custom Quote",
-        cnt_desc: "Submit your details below. Every enquiry is saved to our Google Sheet, emailed to our team, and opens WhatsApp for instant response.",
+        cnt_desc: "Use the sliders to set your monthly electricity bill or required kW capacity, then submit. Every enquiry goes to our Google Sheet, Email, and WhatsApp.",
         cnt_addr_lbl: "Service Area:",
         cnt_phone_lbl: "Phone / WhatsApp:",
         cnt_email_lbl: "Email:",
         cnt_note: "No public pricing—only transparent, tailored quotes based on your exact requirement.",
         tab_install: "Installation / Service",
         tab_trade: "Fitter / B2B Trade",
+        fs_heading: "⚡ Slide to Select Your Requirement (Based on Bill)",
+        fs_bill_lbl: "Monthly Bill",
+        fs_kw_lbl: "Solar Capacity",
         f_name: "Your Name *",
         f_phone: "Phone / WhatsApp *",
         f_loc: "Area / City *",
         f_type: "Requirement Type *",
         f_company: "Fitter / Business Name (Optional)",
-        f_msg: "Details (kW Size, Monthly Bill, or Component List) *",
+        f_msg: "Additional Notes or Component List (Optional)",
+        f_msg_ph: "Optional: Roof type, preferred panel/inverter brand, or B2B component list...",
         f_submit: "Submit & Send on WhatsApp",
         ftr_tag: "Solar Panel Fitting, Maintenance & B2B Component Trading • Kota, Rajasthan",
         ftr_rights: "All rights reserved.",
@@ -1037,15 +1186,19 @@
       },
       hi: {
         topbar_area: "कोटा, राजस्थान और आसपास के क्षेत्रों में सेवा उपलब्ध",
-        brand_sub: "सॉल्यूशंस प्रा. लि. • कोटा, राजस्थान",
-        hero_brand_tag: "कोटा में सोलर फ़िटिंग, मेंटेनेंस और B2B कंपोनेंट ट्रेडिंग के लिए आपका विश्वसनीय पार्टनर",
+        brand_sub: "कोटा, राजस्थान",
+        hero_kicker: "⚡ कोटा का विश्वसनीय सोलर एनर्जी और होलसेल पार्टनर",
+        hero_brand_tag: "रूफटॉप सोलर फ़िटिंग • मासिक AMC और रिप्लेसमेंट • B2B कंपोनेंट ट्रेडिंग",
+        chip_1: "✓ घरेलू और कमर्शियल",
+        chip_2: "✓ होलसेल फ़िटर सप्लाई",
+        chip_3: "✓ कोटा, राजस्थान",
         pill_comm: "🏢 कमर्शियल",
         pill_res: "🏠 घरेलू",
         nav_services: "सेवाएं",
         nav_trading: "फ़िटर ट्रेडिंग",
         nav_calc: "सोलर अनुमान",
         nav_contact: "कोटेशन मांगें",
-        hero_badge: "☀️ कोटा के विश्वसनीय सोलर फ़िटर और ट्रेडर",
+        hero_badge: "☀️ कस्टम कोटेशन • कीमत अनुरोध पर",
         hero_title: "कोटा के लिए संपूर्ण सोलर इंस्टॉलेशन और होलसेल कंपोनेंट्स",
         hero_desc: "घरेलू और कमर्शियल रूफटॉप सोलर लगाने से लेकर मासिक सर्विस, बैटरी/इन्वर्टर रिप्लेसमेंट और छोटे सोलर फ़िटर्स के लिए थोक सप्लाई तक—आपकी जरूरत के अनुसार कस्टम कोटेशन पाएं।",
         cta_quote: "कस्टम कोटेशन मांगें",
@@ -1099,19 +1252,23 @@
         trd_box_d: "गोपनीय B2B रेट्स के लिए ट्रेड फॉर्म या व्हाट्सऐप पर अपनी लिस्ट भेजें।",
         trd_btn: "ट्रेड इन्क्वायरी फॉर्म खोलें",
         cnt_title: "अपना कस्टम कोटेशन प्राप्त करें",
-        cnt_desc: "नीचे अपनी जानकारी भरें। हर इन्क्वायरी हमारे Google Sheet व ईमेल पर दर्ज होती है और तुरंत व्हाट्सऐप पर खुलती है।",
+        cnt_desc: "स्लाइडर से अपना मासिक बिजली बिल या आवश्यक kW क्षमता चुनें और सबमिट करें। आपकी जानकारी Google Sheet, ईमेल और व्हाट्सऐप पर भेजी जाती है।",
         cnt_addr_lbl: "सेवा क्षेत्र:",
         cnt_phone_lbl: "फ़ोन / व्हाट्सऐप:",
         cnt_email_lbl: "ईमेल:",
         cnt_note: "सार्वजनिक रेट नहीं—आपकी जरूरत के अनुसार पारदर्शी और सटीक कोटेशन।",
         tab_install: "इंस्टॉलेशन / सर्विस",
         tab_trade: "फ़िटर / B2B ट्रेड",
+        fs_heading: "⚡ बिल के अनुसार अपनी आवश्यकता चुनने के लिए स्लाइड करें",
+        fs_bill_lbl: "मासिक बिजली बिल",
+        fs_kw_lbl: "सोलर क्षमता",
         f_name: "आपका नाम *",
         f_phone: "फ़ोन / व्हाट्सऐप नंबर *",
         f_loc: "क्षेत्र / शहर *",
         f_type: "आवश्यकता का प्रकार *",
         f_company: "फ़िटर / बिज़नेस का नाम (वैकल्पिक)",
-        f_msg: "विवरण (kW साइज, मासिक बिल, या सामान की लिस्ट) *",
+        f_msg: "अतिरिक्त जानकारी या सामान की लिस्ट (वैकल्पिक)",
+        f_msg_ph: "वैकल्पिक: छत का प्रकार, पसंदीदा ब्रांड, या B2B सामान की लिस्ट लिखें...",
         f_submit: "सबमिट करें और व्हाट्सऐप पर भेजें",
         ftr_tag: "सोलर पैनल फ़िटिंग, मेंटेनेंस और B2B कंपोनेंट ट्रेडिंग • कोटा, राजस्थान",
         ftr_rights: "सर्वाधिकार सुरक्षित।",
@@ -1141,8 +1298,15 @@
           el.textContent = translations[currentLang][key];
         }
       });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (translations[currentLang][key]) {
+          el.setAttribute("placeholder", translations[currentLang][key]);
+        }
+      });
       populateSelect();
       updateCalc();
+      renderFormSliderSummary();
     }
 
     function populateSelect() {
@@ -1167,7 +1331,7 @@
     }
 
     // =========================================================
-    // 4. KOTA SOLAR ESTIMATOR (1 kW = 120 units @ ₹8 = ₹960/kW)
+    // 4. HERO KOTA SOLAR ESTIMATOR (1 kW = 120 units @ ₹8 = ₹960/kW)
     // =========================================================
     function updateCalc() {
       const bill = Number(document.getElementById("billSlider").value);
@@ -1188,15 +1352,46 @@
     }
 
     function prefillFromCalc() {
-      const bill = document.getElementById("billDisplay").textContent;
-      const kw = document.getElementById("kwOutput").textContent;
+      const bill = Number(document.getElementById("billSlider").value);
+      document.getElementById("formBillSlider").value = bill;
+      onFormBillSlide();
       selectFormTab("install");
-      document.getElementById("custDetails").value =
-        `Estimated Requirement: ${kw} system (Monthly electricity bill approx. ${bill}). Please share a custom quote.`;
     }
 
     // =========================================================
-    // 5. FORM SUBMISSION -> GOOGLE SHEET + EMAIL + WHATSAPP
+    // 5. FORM REQUIREMENT SLIDERS (LINKED BILL <-> kW)
+    // =========================================================
+    function onFormBillSlide() {
+      const bill = Number(document.getElementById("formBillSlider").value);
+      const kw = Math.max(1, Math.min(50, Math.round(bill / 960)));
+      document.getElementById("formKwSlider").value = kw;
+      renderFormSliderSummary(bill, kw);
+    }
+
+    function onFormKwSlide() {
+      const kw = Number(document.getElementById("formKwSlider").value);
+      const estBill = Math.min(50000, Math.max(1000, Math.round((kw * 960) / 500) * 500));
+      document.getElementById("formBillSlider").value = estBill;
+      renderFormSliderSummary(kw * 960, kw);
+    }
+
+    function renderFormSliderSummary(billOverride, kwOverride) {
+      const bill = billOverride ?? Number(document.getElementById("formBillSlider").value);
+      const kw = kwOverride ?? Number(document.getElementById("formKwSlider").value);
+      const units = kw * 120;
+      const offset = kw * 960;
+
+      document.getElementById("formBillVal").textContent = "₹" + Number(document.getElementById("formBillSlider").value).toLocaleString("en-IN");
+      document.getElementById("formKwVal").textContent = kw + " kW";
+
+      document.getElementById("formSliderSummary").textContent =
+        currentLang === "en"
+          ? `Selected: ${kw} kW (~${units.toLocaleString("en-IN")} Units/mo • ~₹${offset.toLocaleString("en-IN")} bill offset)`
+          : `चुना गया: ${kw} kW (~${units.toLocaleString("en-IN")} यूनिट/माह • ~₹${offset.toLocaleString("en-IN")} मासिक बचत)`;
+    }
+
+    // =========================================================
+    // 6. FORM SUBMISSION -> GOOGLE SHEET + EMAIL + WHATSAPP
     // =========================================================
     async function handleEnquirySubmit(e) {
       e.preventDefault();
@@ -1205,6 +1400,12 @@
       status.className = "status-msg";
       status.style.display = "none";
 
+      const selectedBill = Number(document.getElementById("formBillSlider").value);
+      const selectedKw = Number(document.getElementById("formKwSlider").value);
+      const extraNotes = document.getElementById("custDetails").value.trim();
+      const sliderSummaryText = `Selected Capacity: ${selectedKw} kW (Monthly Bill: ₹${selectedBill.toLocaleString("en-IN")}, Est. ${selectedKw * 120} Units/mo)`;
+      const combinedDetails = extraNotes ? `${sliderSummaryText} | Notes: ${extraNotes}` : sliderSummaryText;
+
       const payload = {
         category: document.getElementById("enquiryCategory").value,
         name: document.getElementById("custName").value.trim(),
@@ -1212,7 +1413,7 @@
         location: document.getElementById("custLocation").value.trim(),
         requirement: document.getElementById("serviceType").value,
         company: document.getElementById("companyName").value.trim() || "-",
-        details: document.getElementById("custDetails").value.trim(),
+        details: combinedDetails,
         timestamp: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })
       };
 
@@ -1238,25 +1439,29 @@
         `Area: ${encodeURIComponent(payload.location)}%0A` +
         `Requirement: ${encodeURIComponent(payload.requirement)}%0A` +
         `Business/Fitter: ${encodeURIComponent(payload.company)}%0A` +
-        `Details: ${encodeURIComponent(payload.details)}`;
+        `Requirement Size: ${encodeURIComponent(sliderSummaryText)}%0A` +
+        `Notes: ${encodeURIComponent(extraNotes || "-")}`;
 
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`, "_blank");
 
       status.className = "status-msg success";
       status.style.display = "block";
       status.textContent = currentLang === "en"
-        ? "Thank you! Your enquiry has been saved to our system and opened in WhatsApp. Our Kota team will contact you shortly."
-        : "धन्यवाद! आपकी जानकारी हमारे सिस्टम में दर्ज हो गई है और व्हाट्सऐप खुल गया है। हमारी कोटा टीम जल्द आपसे संपर्क करेगी।";
+        ? "Thank you! Your enquiry and selected kW requirement have been saved and opened in WhatsApp."
+        : "धन्यवाद! आपकी जानकारी और चुनी गई kW क्षमता दर्ज हो गई है और व्हाट्सऐप खुल गया है।";
 
       btn.disabled = false;
       btn.textContent = translations[currentLang].f_submit;
       document.getElementById("enquiryForm").reset();
       document.getElementById("custLocation").value = "Kota, Rajasthan";
+      document.getElementById("formBillSlider").value = 3000;
+      onFormBillSlide();
     }
 
     // Initialize
     populateSelect();
     updateCalc();
+    onFormBillSlide();
   </script>
 </body>
 </html>
